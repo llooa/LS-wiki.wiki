@@ -1,4 +1,4 @@
-[Home](/) | [Cast](Cast) | [Collectibles](Collectibles)
+[Home](LS-wiki/wiki) | [Cast](Cast) | [Collectibles](Collectibles)
 
 <img src="images/logo_bigstar.svg" alt="StarGazers Logo" style="width:300px;">
 
